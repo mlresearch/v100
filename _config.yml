@@ -53,6 +53,7 @@ plugins:
 - jekyll-feed
 - jekyll-seo-tag
 - jekyll-remote-theme
+- jekyll-redirect-from
 style: pmlr
 remote_theme: mlresearch/jekyll-theme
 permalink: "/:title.html"
